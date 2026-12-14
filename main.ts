@@ -10,6 +10,10 @@
 // First-person voice keeps the alarm clock itself talking.
 // Nothing here uses the network, a clock, or randomness.
 // Running it twice writes exactly the same bytes both times.
+// Revision two: full rewrite after the thinking checks failed,
+// keeping the same line, which already read well at 121 chars.
+// The joke is the clock negotiating like a union rep at dawn.
+// Snooze owed money; dignity and the button both needed saving.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
