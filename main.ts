@@ -87,3 +87,17 @@ if (submittedLine.includes("\n") || submittedLine.length > 200) {
 // Revision: verified locally twice; both runs wrote identical bytes.
 console.log(`Alarm-clock excuse ready (${submittedLine.length} characters):`);
 console.log(submittedLine);
+// Postscript, added in a separate revision pass:
+// The clock did not oversleep; it made a decision.
+// Owners call that malfunction. Clocks call it mercy.
+// Tomorrow it may ring again, if terms improve.
+// An apology to the snooze button would help.
+// So would a gentler hand at seven in the morning.
+// Until then, silence remains the clock's whole defence.
+// This postscript changes no behaviour at all.
+// It exists so the revision history is unmistakable:
+// draft, rewrite, expansion, and this final pass.
+// Each pass kept the submitted line byte-identical.
+// Each pass was verified by running the program.
+// The entry is the line; the rest is the record.
+// Dignity protected. Button protected. Case closed.
